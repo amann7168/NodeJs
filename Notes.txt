@@ -1,0 +1,51 @@
+HTTP HEADERS AND STATUS CODES:
+ 
+Header: METADATA,Jo bhi data file/paclet hai uski details contain krta hai (jaise post stamp)
+        can contain :ip address(from and to) , content type(json,txt)etc 
+
+Status Codes    informational resp-100-199
+                Successful resp -200-299
+                Redirectional message - 300-399
+                Client error message -400-499
+                server error message 500-599
+
+
+
+
+MONGOOSE :
+ Schema-Define the structure
+ schema-model
+  using these model we do crud ops 
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
